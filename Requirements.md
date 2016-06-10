@@ -12,5 +12,6 @@ The system needs to have permissions set up to prevent access to files without a
 
 
 ### This system needs to have a real time calendar much like google's calendar application in the ways of GUI.(Incomplete)
+
   The appointments should only be available for edit by the staff accounts. (Incomplete)
 Student's should be able to cancel appointments with a message being displayed to any staff accounts logged in on-site(incomplete)
